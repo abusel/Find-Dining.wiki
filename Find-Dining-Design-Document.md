@@ -7,8 +7,23 @@ Users will open the app and find a single restaurant recommendation within their
 # Technical
 ## Models
 * Restaurant: JSON Object
-** Main Image
+- Main Image: UI Image
+- Title: String
+- Price Range: String
+- Rating: String
+- Address: String
 
 ## Views
+* UICardView: subclass of UIView containing UILabels, UIImages, and UI Buttons
 ## Controllers
+* UINavigationBar: made of UIButtons allowing users to interact with the app and navigate to the next restaurant before I implement the animations necessary to make this navigation bar unnecessary
 ## Other
+* Array of restaurants (JSON Objects) in the vicinity received from a call to the Google Places API
+# Weekly Milestones
+## Week 4
+* implement working API call and selection of random restaurant from the array of restaurants
+* initial views and navigation through the UINavigation Bar
+## Week 5
+* implement animations for a cleaner user experience and recognize user interactions in order to navigate to the next restaurant object "card"
+## Week 6
+* polish and implement color scheme
