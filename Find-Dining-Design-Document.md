@@ -7,11 +7,11 @@ Users will open the app and find a single restaurant recommendation within their
 # Technical
 ## Models
 * Restaurant: JSON Object
-- Main Image: UI Image
-- Title: String
-- Price Range: String
-- Rating: String
-- Address: String
+    - Main Image: UI Image
+    - Title: String
+    - Price Range: String
+    - Rating: String
+    - Address: String
 
 ## Views
 * UICardView: subclass of UIView containing UILabels, UIImages, and UI Buttons
