@@ -12,7 +12,7 @@ Users will open the app and find a single restaurant recommendation within their
     - Price Range: String
     - Rating: Double
     - Number of Reviews: Int
-    - Address: String
+    - Address: [String]
     - Yelp Link: String
     - Yelp ID: String
 * Potential Restaurants Struct: 
