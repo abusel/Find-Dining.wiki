@@ -10,8 +10,13 @@ Users will open the app and find a single restaurant recommendation within their
     - Main Image: UI Image
     - Title: String
     - Price Range: String
-    - Rating: String
+    - Rating: Double
+    - Number of Reviews: Int
     - Address: String
+    - Yelp Link: String
+    - Yelp ID: String
+
+
 
 ## Views
 * UICardView: subclass of UIView containing UILabels, UIImages, and UI Buttons
